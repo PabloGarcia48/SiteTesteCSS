@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Consulta da carteira · Demonstração</title>
+  <link rel="stylesheet" href="validador.css">
+  <script src="app.js" defer></script>
+  <script src="validador.js" defer></script>
+</head>
+<body class="validator-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="accessibility"><button id="contrast-toggle" type="button" aria-pressed="false">Alto contraste</button><button id="font-toggle" type="button" aria-pressed="false">Aumentar fonte</button></div>
+  <header class="validator-header">
+    <a href="index.html" class="validator-logo" aria-label="Voltar à home do modelo demonstrativo"><img src="assets/logo-meia-entrada.svg" width="228" height="83" alt="meiaentrada.org.br"></a>
+    <a class="header-action" href="#resultado">Validar CIE</a>
+    <a class="header-menu" href="menu.html" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></a>
+  </header>
+  <main id="conteudo">
+    <section class="validator-title"><h1>Consulta da CIE – Carteira de Identificação Estudantil</h1></section>
+    <section class="validator-content" aria-label="Dados da carteira">
+      <article class="validator-panel" id="resultado">
+        <div class="demo-status"><svg class="status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><div class="status-summary"><h2>CIE demonstrativa</h2><p>até <span id="status-expiry"></span></p></div><div class="clock"><strong id="clock">--:--:--</strong><span>Brasília, agora</span></div></div>
+        <p class="status-disclaimer">Modelo demonstrativo · Certificado não verificado</p>
+        <div class="validator-person">
+          <img id="student-photo" src="assets/SheilaImage.jpg" alt="Foto de Sheila Daiane Martins Padilha" width="150" height="200">
+          <div><h2 id="student-name"></h2><p class="field-label">CÓDIGO DE USO</p><p id="cie" class="use-code"></p></div>
+        </div>
+        <dl class="validator-data">
+          <div><dt>INSTITUIÇÃO DE ENSINO</dt><dd id="institution"></dd></div>
+          <div><dt>CURSO</dt><dd id="course"></dd></div>
+          <div><dt>ENTIDADE EMISSORA</dt><dd>Não verificada · Modelo local</dd></div>
+          <div><dt>VALIDADE INFORMADA</dt><dd id="expiry-date"></dd></div>
+          <div><dt>DOCUMENTO DE IDENTIFICAÇÃO</dt><dd id="cpf"></dd></div>
+        </dl>
+        <section class="attribute-block"><h2>Certificado de atributo</h2><p>Conteúdo fornecido em formato PEM, exibido sem verificação de autenticidade ou vínculo com os dados desta página.</p><pre tabindex="0" aria-label="Conteúdo PEM fornecido, não verificado">MIID+TCCAuECAQEwfKB6MHWkczBxMQswCQYDVQQGEwJCUjETMBEGA1UECgwKSUNQLUJyYXNpbDEmMCQGA1UECwwdVU5JQU8gTkFDSU9OQUwgRE9TIEVTVFVEQU5URVMxJTAjBgNVBAMMHFBhYmxvIFJvYmVydG8gZGUgTGltYSBHYXJjaWECAQGggdswgdikgdUwgdIxCzAJBgNVBAYTAkJSMRMwEQYDVQQKDApJQ1AtQnJhc2lsMRcwFQYDVQQLDA4xNDEyMTk1NzAwMDEwOTEZMBcGA1UECwwQVmlkZW9jb25mZXJlbmNpYTEbMBkGA1UECwwSQUMgVkFMSUQgQlJBU0lMIFY1MRswGQYDVQQLDBJQZXNzb2EgSnVyaWRpY2EgQTMxGDAWBgNVBAsMD0FDIFZBTElEIEJSQVNJTDEmMCQGA1UEAwwdVU5JQU8gTkFDSU9OQUwgRE9TIEVTVFVEQU5URVMwDQYJKoZIhvcNAQEFBQACBAEUmf4wIhgPMjAyNjA1MDQyMDI4MjFaGA8yMDI3MDMzMTIzNTk1OVowgc0wRgYFYEwBCgExPRM7MjAwMzE5ODMwMDQwMzU1MzA2NzAwMDAwMDAwMDMxMTMxMjAwMDAwNTA3NTE1MTkzNSAgICAgICAgICAwdgYFYEwBCgIxbRNrQ2VudHJvIFVuaXZlcnNpdGFyaW8gVW5pZmF0ZWNpZSAgICAgICAgIFNVUEVSSU9SICAgICAgIEFuYWxpc2UgZSBEZXNlbnZvbHZpbWVudG8gZGUgU1NhbyBMZW9wb2xkbyAgICAgICAgUlMwCwYFYEwBBAMxAhMAMHcwMwYDVR0fBCwwKqEohiZodHRwczovL3VuZS5kbmUudmMvdjEvY3JsL3VuZS5jcmw/aWQ9MzAdBgNVHSMEFoAUhWnQNkvkkeC2WAqaO916MhB6X2AwIQYIKwYBBQUHAQEEFTATBggrBgEFBQcwAgQHhgVIVFRQUzANBgkqhkiG9w0BAQUFAAOCAQEARdTSnITdirrT+bWoqQGXvi9xP6eTKSRXcuDVOhvgdnTYr/Fz9dUBv6gR16bveDFJ9g3i+Ybvx05lnriaHgM77rAMPo3EP5/xZ0EdJKQZe7b+RfYYV32Ewc9nLKW3pErrO4Fbl40fJ3j/XwgqZYyJUTLLSZYUqEMFeV6aOsoy4MA3EXLTWRouOwr/0/34VtAKYfNl1xQUxHxROGGWkf1RAq4g6F6dImBeHsQZ3AkbpXIYLn434q+QwWZaax9NZ34pMv2XipsO+bYm8Vo71X/230aREbmQpIFCiynFvfrmJUQtMdperYSEVNymcCzTrEjXxR7liJFq3yy4hakvor396g==</pre></section>
+        <section class="query-record"><h2>Registro da consulta</h2><p>Feita em <span id="query-time"></span> · Endereço deste modelo: <strong id="model-host"></strong>. Consulta demonstrativa, sem validação oficial.</p></section>
+        <div class="result-actions"><a class="primary-action" href="https://www.meiaentrada.org.br/validador/">Validar outra CIE</a><a class="outline-action" href="https://www.meiaentrada.org.br/validador/itens-de-seguranca/">Ver itens de segurança da CIE</a></div>
+      </article>
+    </section>
+  </main>
+  <footer class="validator-footer">
+    <a href="https://www.meiaentrada.org.br/" class="footer-logo" aria-label="Visitar o site oficial meiaentrada.org.br"><img src="assets/logo-meia-entrada.svg" width="228" height="83" alt="meiaentrada.org.br"></a>
+    <p>Referência sobre a Lei da Meia-Entrada e validação da Carteira de Identificação Estudantil.</p>
+    <nav aria-label="Referências externas">
+      <h2>FONTES LEGAIS</h2>
+      <ul><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12933.htm">Lei 12.933/2013</a></li><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/decreto/d8537.htm">Decreto 8.537/2015</a></li><li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13179.htm">Lei 13.179/2015</a></li></ul>
+      <h2>O SITE</h2>
+      <ul><li><a href="https://www.meiaentrada.org.br/sobre/">Sobre</a></li><li><a href="https://www.meiaentrada.org.br/onde-tirar-a-cie/">Onde tirar a CIE</a></li><li><a href="https://www.meiaentrada.org.br/perguntas-e-respostas/">Perguntas frequentes</a></li><li><a href="https://www.meiaentrada.org.br/contato/">Contato</a></li><li><a href="https://www.meiaentrada.org.br/termos/">Termos de uso</a></li><li><a href="https://www.meiaentrada.org.br/politica-de-privacidade/">Política de privacidade</a></li></ul>
+    </nav>
+    <div class="footer-base"><a href="https://www.meiaentrada.org.br/">www.meiaentrada.org.br</a><p class="footer-note">Demonstração independente · Não realiza validação oficial</p><a class="footer-home" href="index.html">Voltar à carteira</a></div>
+  </footer>
+</body>
+</html>

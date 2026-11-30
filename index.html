@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e6eaf8">
+  <title>Carteira estudantil · Demonstração</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/qrcode.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+  <main class="card" aria-label="Modelo de carteira estudantil">
+    <header class="header">
+      <div class="brand" aria-label="Documento Nacional do Estudante"><span class="brand-mark">dne</span><span class="brand-name">Documento<br>Nacional<br>do Estudante</span></div>
+      <div class="header-actions"><span class="une" aria-label="UNE">UNE</span><span class="menu-button" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7h26M3 16h26M3 25h26"/></svg></span></div>
+    </header>
+    <a class="home-menu" href="menu.html" aria-label="Abrir menu"><span class="visually-hidden">Menu</span></a>
+
+    <section class="identity" aria-label="Foto e identificação">
+      <div class="portrait"><img id="student-photo" src="assets/SheilaImage.jpg" alt="Foto de Sheila Daiane Martins Padilha"></div>
+      <div class="qr-card"><a id="qr-link" class="qr-link" href="validador.html" aria-label="Abrir os dados da carteira"><img id="qr-image" alt="QR Code para a página demonstrativa com os dados da carteira"></a><span class="qr-caption">Consultar dados · Demonstração</span><div class="cie-label">Nº da CIE</div><strong id="cie"></strong></div>
+    </section>
+
+    <section class="details" aria-label="Dados do estudante">
+      <h1 id="student-name"></h1>
+      <p><strong>Ins. Ensino:</strong> <span id="institution"></span></p>
+      <p><strong>Curso:</strong> <span id="course"></span></p>
+      <p><strong>CPF:</strong> <span id="cpf"></span></p>
+      <p><strong>Data de Nasc:</strong> <span id="birth-date"></span></p>
+      <p><strong>Validade:</strong> <span id="expiry-date"></span></p>
+    </section>
+
+    <div class="actions"><a class="certificate" href="certificado.html" aria-label="Abrir certificado"><span class="visually-hidden">Certificado</span></a><button class="wallet" disabled title="Demonstração"><span class="wallet-icon"><i></i><i></i><i></i></span><span>Adicionar à<strong>Carteira da Apple</strong></span></button></div>
+  </main>
+  <footer>Modelo demonstrativo · Sem validade documental</footer>
+  </div>
+
+</body>
+</html>

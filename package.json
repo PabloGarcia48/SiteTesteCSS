@@ -1,0 +1,8 @@
+{
+  "name": "carteira-estudantil-editavel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check app.js && node --check validador.js"
+  }
+}
