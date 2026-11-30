@@ -9,7 +9,7 @@ const data = {
   cie: '62KSW5',
   photo: 'assets/SheilaImage.jpg',
   // Opcional: URL pública completa da página quando o site for hospedado.
-  validatorUrl: '',
+  validatorUrl: 'https://pablogarcia48.github.io/SiteTesteCSS/validador.html',
 };
 
 const byId = id => document.getElementById(id);
